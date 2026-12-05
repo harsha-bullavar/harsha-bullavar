@@ -117,12 +117,19 @@ Hey! I'm **Harsha BR**, an Information Security student at **GM University** wit
 <div align="center">
 
 <a href="https://github.com/Harsha-bullavar">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=Harsha-bullavar&show_icons=true&theme=dark&hide_border=true&bg_color=14161b&title_color=f8fafc&icon_color=a855f7&text_color=cbd5e1" alt="Harsha-bullavar GitHub Stats" />
+  <img height="165em" src="https://github-stats-extended.vercel.app/api?username=Harsha-bullavar&show_icons=true&theme=dark&hide_border=true&bg_color=14161b&title_color=f8fafc&icon_color=a855f7&text_color=cbd5e1" alt="Harsha-bullavar GitHub Stats" />
 </a>
 <a href="https://github.com/Harsha-bullavar">
   <img height="165em" src="https://github-readme-streak-stats.herokuapp.com/?user=Harsha-bullavar&theme=dark&hide_border=true&background=14161b&ring=a855f7&fire=f472b6&currStreakLabel=f8fafc" alt="Harsha-bullavar GitHub Streak" />
 </a>
 
+<br/>
+
+<a href="https://github.com/Harsha-bullavar">
+  <img height="165em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Harsha-bullavar&layout=compact&theme=dark&hide_border=true&bg_color=14161b&title_color=f8fafc&text_color=cbd5e1" alt="Top Languages" />
+</a>
+
+</div>
 <br/>
 
 <a href="https://github.com/Harsha-bullavar">
