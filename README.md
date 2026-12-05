@@ -133,7 +133,7 @@ Hey! I'm **Harsha BR**, an Information Security student at **GM University** wit
 <br/>
 
 <a href="https://github.com/Harsha-bullavar">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Harsha-bullavar&layout=compact&theme=dark&hide_border=true&bg_color=14161b&title_color=f8fafc&text_color=cbd5e1" alt="Top Languages" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Harsha-bullavar&layout=compact&theme=dark&hide_border=true&bg_color=14161b&title_color=f8fafc&text_color=cbd5e1"  />
 </a>
 
 </div>
