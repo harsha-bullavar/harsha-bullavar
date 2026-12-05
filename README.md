@@ -39,13 +39,13 @@
 
 ## About Me
 
-Hey! I'm **Harsha BR**, an Information Security student at **GM University** with a strong interest in **Cybersecurity & AI**. I enjoy exploring defensive security, understanding how systems and networks are protected, and building practical projects along the way[cite: 5, 6].
+Hey! I'm **Harsha BR**, an Information Security student at **GM University** with a strong interest in **Cybersecurity & AI**. I enjoy exploring defensive security, understanding how systems and networks are protected, and building practical projects along the way.
 
-*  Information Security student at **GM University**[cite: 6]
-*  Interested in **Cybersecurity** and **Information Security**[cite: 6]
-*  Exploring **Network Security** and **Defensive Security**[cite: 6]
-*  Interested in **SOC Operations**, **Blue Team Security**, and **Digital Forensics & Incident Response (DFIR)**[cite: 5, 6]
-*  Programming & core foundations in **Python**, **C**, **SQL**, **Web Development**, and **Database Management Systems**[cite: 5, 6]
+*  Information Security student at **GM University**
+*  Interested in **Cybersecurity** and **Information Security**
+*  Exploring **Network Security** and **Defensive Security**
+*  Interested in **SOC Operations**, **Blue Team Security**, and **Digital Forensics & Incident Response (DFIR)**
+*  Programming & core foundations in **Python**, **C**, **SQL**, **Web Development**, and **Database Management Systems**
 *  Exploring **Artificial Intelligence** and its applications in technology[cite: 6]
 
 ---
@@ -88,10 +88,10 @@ Hey! I'm **Harsha BR**, an Information Security student at **GM University** wit
 
 | Area | What I Do |
 | :--- | :--- |
-| 🛡️ **Cybersecurity & Defensive Security** | Exploring network security, system protection, SOC operations, blue team workflows, and DFIR[cite: 5, 6] |
-| 💻 **Programming & Databases** | Writing code in Python and C, working with SQL and database management systems, and building web projects[cite: 5, 6] |
-| 🤖 **AI & Technology Exploration** | Experimenting with AI tools and practical applications in modern workflows[cite: 6] |
-| 🚀 **Web & Deployment** | Deploying web applications and portfolio projects on Vercel and GitHub[cite: 5, 6] |
+| 🛡️ **Cybersecurity & Defensive Security** | Exploring network security, system protection, SOC operations, blue team workflows, and DFIR |
+| 💻 **Programming & Databases** | Writing code in Python and C, working with SQL and database management systems, and building web projects |
+| 🤖 **AI & Technology Exploration** | Experimenting with AI tools and practical applications in modern workflows |
+| 🚀 **Web & Deployment** | Deploying web applications and portfolio projects on Vercel and GitHub |
 
 ---
 
