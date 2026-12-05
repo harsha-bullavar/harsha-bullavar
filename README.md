@@ -18,12 +18,12 @@
 
 Hey! I'm **Harsha BR**, an Information Security student at **GM University** with a strong interest in **Cybersecurity & AI**. I enjoy exploring defensive security, understanding how systems and networks are protected, and building practical projects along the way.
 
-- 🛡️ Information Security student at **GM University**
-- 🔐 Interested in **Cybersecurity** and **Information Security**
-- 🌐 Exploring **Network Security** and **Defensive Security**
-- 🚨 Interested in **SOC Operations**, **Blue Team Security**, and **Digital Forensics & Incident Response (DFIR)**
-- 💻 Programming & core foundations in **Python**, **C**, **SQL**, **Web Development**, and **Database Management Systems**
-- 🤖 Exploring **Artificial Intelligence** and its applications in technology
+-  Information Security student at **GM University**
+-  Interested in **Cybersecurity** and **Information Security**
+-  Exploring **Network Security** and **Defensive Security**
+-  Interested in **SOC Operations**, **Blue Team Security**, and **Digital Forensics & Incident Response (DFIR)**
+-  Programming & core foundations in **Python**, **C**, **SQL**, **Web Development**, and **Database Management Systems**
+-  Exploring **Artificial Intelligence** and its applications in technology
 
 ---
 
@@ -65,10 +65,10 @@ Hey! I'm **Harsha BR**, an Information Security student at **GM University** wit
 
 | Area | What I Do |
 | :--- | :--- |
-| 🛡️ **Cybersecurity & Defensive Security** | Exploring network security, system protection, SOC operations, blue team workflows, and DFIR |
-| 💻 **Programming & Databases** | Writing code in Python and C, working with SQL and database management systems, and building web projects |
-| 🤖 **AI & Technology Exploration** | Experimenting with AI tools and practical applications in modern workflows |
-| 🚀 **Web & Deployment** | Deploying web applications and portfolio projects on Vercel and GitHub |
+|  **Cybersecurity & Defensive Security** | Exploring network security, system protection, SOC operations, blue team workflows, and DFIR |
+|  **Programming & Databases** | Writing code in Python and C, working with SQL and database management systems, and building web projects |
+|  **AI & Technology Exploration** | Experimenting with AI tools and practical applications in modern workflows |
+|  **Web & Deployment** | Deploying web applications and portfolio projects on Vercel and GitHub |
 
 ---
 
@@ -78,9 +78,7 @@ Hey! I'm **Harsha BR**, an Information Security student at **GM University** wit
   <a href="https://harsha-portfolio-seven-rho.vercel.app/">
     <img src="https://img.shields.io/badge/HARSHA%20PORTFOLIO-0A1128?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Harsha Portfolio" />
   </a>
-  <a href="https://harsha-portfolio-seven-rho.vercel.app/">
-    <img src="https://img.shields.io/badge/VISIT%20MY%20WEBSITE-38BDF8?style=for-the-badge&color=38BDF8" alt="Visit My Website" />
-  </a>
+  
 </p>
 
 🔗 **Live Link:** https://harsha-portfolio-seven-rho.vercel.app/
